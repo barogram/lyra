@@ -1,6 +1,6 @@
 [Unit]
 Description=Lyra music library service
-Documentation=https://astralwaveorg.github.io/lyra/
+Documentation=https://barogram.github.io/lyra/
 After=network-online.target
 Wants=network-online.target
 

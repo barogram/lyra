@@ -1,8 +1,8 @@
 site_name: Lyra
 site_description: 自托管音乐库歌词、标签与整理工具
-site_url: https://astralwaveorg.github.io/lyra/
-repo_url: https://github.com/astralwaveorg/lyra
-repo_name: astralwaveorg/lyra
+site_url: https://barogram.github.io/lyra/
+repo_url: https://github.com/barogram/lyra
+repo_name: barogram/lyra
 edit_uri: edit/main/docs/
 docs_dir: docs
 site_dir: site
@@ -86,4 +86,4 @@ extra_css:
 extra:
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/astralwaveorg/lyra
+      link: https://github.com/barogram/lyra

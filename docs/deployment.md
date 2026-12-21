@@ -280,7 +280,7 @@ mkdocs serve
 推送到 `main` 后，`.github/workflows/docs.yml` 会构建并推送到 `gh-pages` 分支。首次使用需要在仓库 Settings → Pages 中把 Source 设为 **Deploy from a branch**，分支选 `gh-pages`，地址为：
 
 ```text
-https://astralwaveorg.github.io/lyra/
+https://barogram.github.io/lyra/
 ```
 
 本地构建检查：
@@ -306,7 +306,7 @@ mkdocs build --strict
 打 tag 后，`.github/workflows/docker.yml` 会构建 `linux/amd64` 和 `linux/arm64` 镜像并推送到：
 
 ```text
-ghcr.io/astralwaveorg/lyra
+ghcr.io/barogram/lyra
 ```
 
 首次发布后，在 GitHub 组织的 Packages 设置中把镜像可见性改为 **Public**，否则 `docker compose pull` 需要登录 GHCR。发布标签包括完整版本、主次版本、主版本、`latest` 和 `sha-<commit>`。

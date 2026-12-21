@@ -111,7 +111,7 @@ max_inline_retry_wait_seconds = 5
 # 若收到 403，那不是「请求太频繁」（过频是 429），而是标识被拦。
 client_name = "Lyra"
 client_version = "1.0.0"
-client_url = "https://github.com/astralwaveorg/lyra"
+client_url = "https://github.com/barogram/lyra"
 # 授权 reference（注册合规用，公开可验证；填你自己的，勿提交到公开仓库）
 authorization_ref = ""
 # 官方文档口径（https://lrclib.net/docs）：
