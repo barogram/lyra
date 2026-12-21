@@ -215,10 +215,10 @@ docker compose up -d
 
 数据库迁移在启动时自动执行，迁移前会生成备份。跨多个大版本升级时，先读 [更新记录](changelog.md) 的迁移说明。
 
-镜像标签使用具体版本，例如：
+使用已发布的镜像标签。迁移到 `ghcr.io/barogram/lyra` 后，旧版标签不一定存在。以下构建支持 amd64 和 arm64：
 
 ```dotenv
-LYRA_VERSION=1.1.0
+LYRA_VERSION=sha-e1b8e60
 ```
 
 不要在生产环境长期使用 `latest`。
