@@ -1,6 +1,6 @@
 # 更新记录
 
-完整记录见仓库根目录的 [CHANGELOG.md](https://github.com/astralwaveorg/lyra/blob/main/CHANGELOG.md)。
+完整记录见仓库根目录的 [CHANGELOG.md](https://github.com/barogram/lyra/blob/main/CHANGELOG.md)。
 
 ## 1.2.1
 

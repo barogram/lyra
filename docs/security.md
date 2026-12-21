@@ -2,7 +2,7 @@
 
 ## 报告漏洞
 
-请使用 [GitHub 私密安全通告](https://github.com/astralwaveorg/lyra/security/advisories/new)。
+请使用 [GitHub 私密安全通告](https://github.com/barogram/lyra/security/advisories/new)。
 
 不要在公开 Issue 中披露未修复的漏洞、利用细节、凭据或用户数据。
 

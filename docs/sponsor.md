@@ -28,8 +28,8 @@ Lyra 是 MIT 许可的开源项目，所有功能都可以免费使用。赞助�
 
 ## 其他参与方式
 
-- 提交 Bug 或功能建议：[Issues](https://github.com/astralwaveorg/lyra/issues)
-- 提交代码或文档：[Pull Request](https://github.com/astralwaveorg/lyra/pulls)
+- 提交 Bug 或功能建议：[Issues](https://github.com/barogram/lyra/issues)
+- 提交代码或文档：[Pull Request](https://github.com/barogram/lyra/pulls)
 - 补充部署经验、翻译、截图
 - 在博客、论坛或 NAS 社区介绍 Lyra
 
