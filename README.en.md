@@ -1,9 +1,9 @@
 # Lyra
 
-[![CI](https://github.com/astralwaveorg/lyra/actions/workflows/ci.yml/badge.svg)](https://github.com/astralwaveorg/lyra/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/astralwaveorg/lyra)](https://github.com/astralwaveorg/lyra/releases)
+[![CI](https://github.com/barogram/lyra/actions/workflows/ci.yml/badge.svg)](https://github.com/barogram/lyra/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/barogram/lyra)](https://github.com/barogram/lyra/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![GHCR](https://img.shields.io/badge/ghcr.io-astralwaveorg%2Flyra-blue?logo=docker)](https://github.com/astralwaveorg/lyra/pkgs/container/lyra)
+[![GHCR](https://img.shields.io/badge/ghcr.io-barogram%2Flyra-blue?logo=docker)](https://github.com/barogram/lyra/pkgs/container/lyra)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 
 Lyra is a self-hosted maintenance tool for a local music library. It fills in lyrics and tags, organizes folders by metadata, detects duplicate audio, and records every write, move, and deletion so it can be reviewed and undone.
@@ -55,7 +55,7 @@ It is built for libraries that already live on a NAS or local disk, mostly FLAC,
 Requires Docker 24+ and Docker Compose v2.
 
 ```bash
-git clone https://github.com/astralwaveorg/lyra.git
+git clone https://github.com/barogram/lyra.git
 cd lyra
 
 cp .env.example .env
@@ -122,7 +122,7 @@ Full reference: [configuration](docs/configuration.md) (Chinese). Deployment and
 - Duplicate detection is read-only. It never deletes files automatically.
 - With `policy.write_enabled = false`, every write endpoint refuses to run.
 
-Report vulnerabilities through [GitHub Security Advisories](https://github.com/astralwaveorg/lyra/security/advisories/new), not a public issue. See [SECURITY.md](SECURITY.md).
+Report vulnerabilities through [GitHub Security Advisories](https://github.com/barogram/lyra/security/advisories/new), not a public issue. See [SECURITY.md](SECURITY.md).
 
 ## Formats
 
@@ -162,7 +162,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [development](docs/development.md).
 
 ## Community and sponsorship
 
-- Issues: [GitHub Issues](https://github.com/astralwaveorg/lyra/issues)
+- Issues: [GitHub Issues](https://github.com/barogram/lyra/issues)
 - Chat group: [sponsor and community](docs/sponsor.md)
 - Donations are optional and do not unlock any feature.
 

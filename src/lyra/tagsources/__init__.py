@@ -264,7 +264,7 @@ class MusicBrainzProvider:
             transport=transport,
             headers={
                 # MusicBrainz 要求带上有意义的 UA，自建镜像同样遵守这个约定
-                "User-Agent": f"Lyra/{__version__} (+https://github.com/astralwaveorg/lyra)",
+                "User-Agent": f"Lyra/{__version__} (+https://github.com/barogram/lyra)",
                 "Accept": "application/json",
             },
         )
