@@ -151,7 +151,7 @@ base_url = ""
 [providers.lrclib]
 client_name = "Lyra"
 client_version = "1.1.0"
-client_url = "https://github.com/astralwaveorg/lyra"
+client_url = "https://github.com/barogram/lyra"
 authorization_ref = ""
 minimum_request_interval_seconds = 0.5
 max_backoff_seconds = 3600
@@ -426,4 +426,4 @@ Token 的处理：
 
 ## 完整示例
 
-仓库中的 [`lyra.example.toml`](https://github.com/astralwaveorg/lyra/blob/main/lyra.example.toml) 是本地运行模板，[`deploy/lyra.container.toml.example`](https://github.com/astralwaveorg/lyra/blob/main/deploy/lyra.container.toml.example) 是容器模板。复制后按注释修改，不要直接改模板文件。
+仓库中的 [`lyra.example.toml`](https://github.com/barogram/lyra/blob/main/lyra.example.toml) 是本地运行模板，[`deploy/lyra.container.toml.example`](https://github.com/barogram/lyra/blob/main/deploy/lyra.container.toml.example) 是容器模板。复制后按注释修改，不要直接改模板文件。

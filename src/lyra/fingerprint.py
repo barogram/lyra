@@ -154,7 +154,7 @@ class AcoustIdClient:
             "acoustid",
             timeout=config.request_timeout_seconds,
             transport=transport,
-            headers={"User-Agent": f"Lyra/{__version__} (+https://github.com/astralwaveorg/lyra)"},
+            headers={"User-Agent": f"Lyra/{__version__} (+https://github.com/barogram/lyra)"},
         )
 
     @property

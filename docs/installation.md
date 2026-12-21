@@ -16,7 +16,7 @@ Lyra 提供三种运行方式：Docker Compose、源码运行和 systemd。绝�
 ### 1. 取得代码
 
 ```bash
-git clone https://github.com/astralwaveorg/lyra.git
+git clone https://github.com/barogram/lyra.git
 cd lyra
 ```
 
