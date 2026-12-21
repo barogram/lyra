@@ -329,6 +329,10 @@ def test_同一首歌的两次下载自动合并(tmp_path: Path):
         name="lib", role="library", path=str(lib), enabled=True, read_only=False,
     )
     plan = build_plan(store, cfg, cfg.roots[0], subpaths=[], exclude=[])
+    assert len(plan["conflicts"]) == 1
+    conflict = plan["conflicts"][0]
+    assert conflict["new_rel_path"] == str(target.relative_to(lib))
+    assert conflict["new_name"] == target.name
     store.save_organize_plan(
         plan_id=str(plan["plan_id"]), root_id=int(root_id),
         subpath="", payload=plan,
@@ -418,3 +422,30 @@ def test_时长差在容差内仍算同一首(tmp_path: Path):
     # 标题与专辑一致（只差大小写）→ 判为同一首
     assert _same_song(lib, "旧目录/05 - Think For Yourself.flac",
                       "The Beatles/Rubber Soul/05 - Think for Yourself.flac")
+
+
+def test_同一文件的两个路径不能自动回收(tmp_path: Path):
+    import os
+
+    cfg, lib = _env(tmp_path)
+    src = lib / "旧目录" / "song.flac"
+    target = lib / "艺人" / "专辑" / "01 - Song.flac"
+    _make_flac(src, "Song", "专辑")
+    target.parent.mkdir(parents=True)
+    os.link(src, target)
+    store = open_store(cfg.storage.resolved_data_dir)
+    try:
+        root_id = store.upsert_root(
+            name="lib", role="library", path=str(lib), enabled=True, read_only=False,
+        )
+        plan = build_plan(store, cfg, cfg.roots[0])
+        assert plan["conflicts"][0]["conflict_type"] == "same_file"
+        store.save_organize_plan(
+            plan_id=plan["plan_id"], root_id=root_id, subpath="", payload=plan,
+        )
+        row = store.organize_plan(plan["plan_id"])
+        result = execute_plan(store, cfg, cfg.roots[0], row, dirs=[])
+        assert result["discarded"] == 0
+        assert src.samefile(target)
+    finally:
+        store.close()
