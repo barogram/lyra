@@ -570,6 +570,27 @@ def build_plan(
             }
         )
 
+    # Linux 区分大小写。只在同一目录内匹配唯一、留在原位的文件，
+    # 并在统计目标数之前还原实际拼写。多个候选时不猜测保留哪一份。
+    existing: dict[tuple[Path, str], str | None] = {}
+    for rel, path in found.items():
+        key = (path.parent, path.name.lower())
+        existing[key] = None if key in existing else rel
+    for move in moves:
+        planned = move["new_rel_path"]
+        if planned in found:
+            continue
+        target = base / planned
+        actual = existing.get((target.parent, target.name.lower()))
+        if not actual or actual in sources or found[actual].is_symlink():
+            continue
+        if target.is_symlink() or (target.exists() and not target.samefile(found[actual])):
+            continue
+        move["new_rel_path"] = actual
+        move["new_name"] = found[actual].name
+        if move["has_sidecar"]:
+            move["sidecar_new"] = str(Path(actual).with_suffix(".lrc"))
+
     # 目标冲突：已存在且不是「本次也要移走的源文件」；或两个源映射到同一个目标。
     target_counts: dict[str, int] = {}
     for move in moves:
@@ -580,6 +601,12 @@ def build_plan(
             move["status"] = "conflict"
             move["reason"] = "多个文件会映射到同一路径"
             move["conflict_type"] = "same_target"
+            continue
+        if target.exists() and (base / move["old_rel_path"]).exists() and target.samefile(base / move["old_rel_path"]):
+            # 不区分大小写的卷上，不能把源文件当成自己的副本回收。
+            move["status"] = "conflict"
+            move["reason"] = "目标与来源指向同一个文件"
+            move["conflict_type"] = "same_file"
             continue
         if target.exists() and move["new_rel_path"] not in sources:
             move["status"] = "conflict"
@@ -961,6 +988,9 @@ def execute_plan(
         old_rel = str(item.get("old_rel_path") or "")
         new_rel = str(item.get("new_rel_path") or "")
         if not old_rel or not new_rel:
+            continue
+        if item.get("conflict_type") == "same_file":
+            result["skipped_conflicts"] = int(result["skipped_conflicts"]) + 1
             continue
         decision = decisions.get(old_rel, "")
         if decision == "replace":
