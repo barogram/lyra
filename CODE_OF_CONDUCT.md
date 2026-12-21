@@ -34,7 +34,7 @@
 
 ## 报告
 
-如遇骚扰或其他不可接受的行为，请通过 GitHub 私下联系维护者，或使用[私密安全通告](https://github.com/astralwaveorg/lyra/security/advisories/new)。
+如遇骚扰或其他不可接受的行为，请通过 GitHub 私下联系维护者，或使用[私密安全通告](https://github.com/barogram/lyra/security/advisories/new)。
 
 所有投诉都会被及时、公正地审查。维护者有义务尊重举报人的隐私和安全。
 

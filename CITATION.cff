@@ -5,8 +5,8 @@ abstract: Self-hosted lyrics, tags, and library organization for a local music c
 type: software
 authors:
   - name: Lyra contributors
-repository-code: https://github.com/astralwaveorg/lyra
-url: https://astralwaveorg.github.io/lyra/
+repository-code: https://github.com/barogram/lyra
+url: https://barogram.github.io/lyra/
 license: MIT
 version: 2.2.39
 date-released: 2026-10-19

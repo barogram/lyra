@@ -7,7 +7,7 @@
 - 可选：`fpcalc`（Chromaprint），用于指纹测试
 
 ```bash
-git clone https://github.com/astralwaveorg/lyra.git
+git clone https://github.com/barogram/lyra.git
 cd lyra
 
 python3 -m venv .venv

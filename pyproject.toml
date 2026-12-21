@@ -43,12 +43,12 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/astralwaveorg/lyra"
-Documentation = "https://astralwaveorg.github.io/lyra/"
-Repository = "https://github.com/astralwaveorg/lyra"
-Issues = "https://github.com/astralwaveorg/lyra/issues"
-Changelog = "https://github.com/astralwaveorg/lyra/blob/main/CHANGELOG.md"
-Sponsor = "https://github.com/astralwaveorg/lyra/blob/main/docs/sponsor.md"
+Homepage = "https://github.com/barogram/lyra"
+Documentation = "https://barogram.github.io/lyra/"
+Repository = "https://github.com/barogram/lyra"
+Issues = "https://github.com/barogram/lyra/issues"
+Changelog = "https://github.com/barogram/lyra/blob/main/CHANGELOG.md"
+Sponsor = "https://github.com/barogram/lyra/blob/main/docs/sponsor.md"
 
 [project.scripts]
 lyra = "lyra.cli:main"

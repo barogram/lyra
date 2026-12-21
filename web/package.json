@@ -29,10 +29,10 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/astralwaveorg/lyra.git",
+    "url": "https://github.com/barogram/lyra.git",
     "directory": "web"
   },
-  "homepage": "https://github.com/astralwaveorg/lyra",
+  "homepage": "https://github.com/barogram/lyra",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   }

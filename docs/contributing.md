@@ -1,11 +1,11 @@
 # 贡献
 
-完整的贡献指南在仓库根目录的 [CONTRIBUTING.md](https://github.com/astralwaveorg/lyra/blob/main/CONTRIBUTING.md)。
+完整的贡献指南在仓库根目录的 [CONTRIBUTING.md](https://github.com/barogram/lyra/blob/main/CONTRIBUTING.md)。
 
 ## 快速开始
 
 ```bash
-git clone https://github.com/astralwaveorg/lyra.git
+git clone https://github.com/barogram/lyra.git
 cd lyra
 python3 -m venv .venv
 ./.venv/bin/pip install -e ".[dev]"
@@ -40,4 +40,4 @@ cd web && npm ci && npm run build && cd ..
 
 ## 行为准则
 
-参与项目即表示同意遵守 [CODE_OF_CONDUCT.md](https://github.com/astralwaveorg/lyra/blob/main/CODE_OF_CONDUCT.md)。
+参与项目即表示同意遵守 [CODE_OF_CONDUCT.md](https://github.com/barogram/lyra/blob/main/CODE_OF_CONDUCT.md)。

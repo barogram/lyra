@@ -66,7 +66,7 @@ EXPOSE 8080
 
 LABEL org.opencontainers.image.title="Lyra" \
       org.opencontainers.image.description="Self-hosted lyrics, tags, and library organization for a local music collection" \
-      org.opencontainers.image.source="https://github.com/astralwaveorg/lyra" \
+      org.opencontainers.image.source="https://github.com/barogram/lyra" \
       org.opencontainers.image.licenses="MIT"
 
 HEALTHCHECK --interval=30s --timeout=5s --start-period=10s --retries=3 \

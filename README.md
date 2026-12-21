@@ -1,9 +1,9 @@
 # Lyra
 
-[![CI](https://github.com/astralwaveorg/lyra/actions/workflows/ci.yml/badge.svg)](https://github.com/astralwaveorg/lyra/actions/workflows/ci.yml)
-[![Release](https://img.shields.io/github/v/release/astralwaveorg/lyra)](https://github.com/astralwaveorg/lyra/releases)
+[![CI](https://github.com/barogram/lyra/actions/workflows/ci.yml/badge.svg)](https://github.com/barogram/lyra/actions/workflows/ci.yml)
+[![Release](https://img.shields.io/github/v/release/barogram/lyra)](https://github.com/barogram/lyra/releases)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
-[![GHCR](https://img.shields.io/badge/ghcr.io-astralwaveorg%2Flyra-blue?logo=docker)](https://github.com/astralwaveorg/lyra/pkgs/container/lyra)
+[![GHCR](https://img.shields.io/badge/ghcr.io-barogram%2Flyra-blue?logo=docker)](https://github.com/barogram/lyra/pkgs/container/lyra)
 [![Python](https://img.shields.io/badge/python-3.11%2B-blue)](https://www.python.org/)
 
 Lyra 是一个自托管的音乐库维护工具。它扫描本地曲库，补齐歌词和标签，按规则整理目录，检查重复音频，并把每一次写入、移动和删除都记进可撤销的记录里。
@@ -66,7 +66,7 @@ Lyra 是一个自托管的音乐库维护工具。它扫描本地曲库，补齐
 需要 Docker 24+ 与 Docker Compose v2。
 
 ```bash
-git clone https://github.com/astralwaveorg/lyra.git
+git clone https://github.com/barogram/lyra.git
 cd lyra
 
 cp .env.example .env
@@ -141,7 +141,7 @@ cat data/initial-password.txt
 - 重复检测只读，不会自动删除任何文件。
 - 只读模式 `policy.write_enabled = false` 下，所有写接口拒绝执行。
 
-发现安全问题请走 [GitHub 私密安全通告](https://github.com/astralwaveorg/lyra/security/advisories/new)，不要公开提交 Issue。细节见 [SECURITY.md](SECURITY.md)。
+发现安全问题请走 [GitHub 私密安全通告](https://github.com/barogram/lyra/security/advisories/new)，不要公开提交 Issue。细节见 [SECURITY.md](SECURITY.md)。
 
 ## 支持格式
 
@@ -205,7 +205,7 @@ Lyra 是 MIT 许可的开源项目，所有功能免费。如果它帮你省下�
 </p>
 <p align="center"><sub>微信 · 支付宝 · 交流群（二维码有效期至 2026-10-26）</sub></p>
 
-- 问题反馈：[GitHub Issues](https://github.com/astralwaveorg/lyra/issues)
+- 问题反馈：[GitHub Issues](https://github.com/barogram/lyra/issues)
 - 交流群说明：[docs/sponsor.md](docs/sponsor.md)
 - 赞赏：完全自愿，不影响任何功能
 

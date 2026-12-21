@@ -14,19 +14,19 @@ const links = [
   {
     title: '项目主页',
     detail: '源码、版本与更新记录',
-    href: 'https://github.com/astralwaveorg/lyra',
+    href: 'https://github.com/barogram/lyra',
     icon: 'Link',
   },
   {
     title: '使用文档',
     detail: '安装、配置、备份与常见问题',
-    href: 'https://astralwaveorg.github.io/lyra/',
+    href: 'https://barogram.github.io/lyra/',
     icon: 'Document',
   },
   {
     title: '问题反馈',
     detail: 'Bug、功能建议与使用疑问',
-    href: 'https://github.com/astralwaveorg/lyra/issues',
+    href: 'https://github.com/barogram/lyra/issues',
     icon: 'Warning',
   },
 ]
